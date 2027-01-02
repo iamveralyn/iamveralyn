@@ -21,4 +21,4 @@ Connect the repository to Cloudflare Pages and first test the default pages.dev 
 
 ## Before migrating the domain
 
-The contact button and some portfolio references still point to the current Squarespace site. Replace or migrate those destinations before cancelling Squarespace. Test all pages and external links, set up the final contact method, and confirm any email-related DNS records are preserved. Do not change the existing domain or subscription until approved.
+The contact button opens a new message to curiositycreatesllc@gmail.com in the visitor's email app. A direct email address is shown as a fallback. A Formspree contact form can be added later. Some portfolio references still point to the former Squarespace site; migrate or replace them. Test all pages and external links, and confirm any email-related DNS records are preserved. Do not change the existing domain or subscription until approved.
